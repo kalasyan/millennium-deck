@@ -1,0 +1,714 @@
+Libraries of GBARecomp inside the games, with their own licences.
+
+=== arm-recomp-core ===
+
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+This repository is licensed under the MIT License in [LICENSE](LICENSE).
+
+Contributor copyrights and per-file notices remain applicable. Licenses
+granted for earlier revisions remain available for those revisions.
+
+=== recomp-diagnostics-core ===
+
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+The repository's current aggregate license classification is `MIT`.
+
+The replay writer and hash code were authored by Matthew Stanley in gbarecomp and snesrecomp. The vbrecomp debug framing donor retains its MIT notice in LICENSES/vbrecomp.txt. The extraction, registry, lifecycle and replay changes are Matthew Stanley contributions.
+
+Matthew Stanley (also credited as Matthew Stan or Matt Stanley) additionally
+offers all contributions for which he holds copyright in this repository under
+the MIT terms in [LICENSE](LICENSE). This grant includes his
+contributions present in existing revisions and branches as of 2026-11-27,
+including donor code copied into this repository. A recipient may use this MIT
+grant for those contributions even when an older revision or retained donor
+notice states PolyForm Noncommercial or GPL terms.
+
+The grant covers only rights held by Matthew Stanley. It does not relicense
+third-party contributions, remove any attribution, or change the license of a
+combined work that includes third-party code with additional conditions. All
+third-party copyrights, license texts and per-file notices remain applicable.
+Previously granted licenses remain available.
+
+--- vbrecomp.txt
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+---
+
+# Attribution
+
+vbrecomp adapts patterns, file layouts, and discrete code snippets
+from the following related repositories:
+
+- **psxrecomp** — runtime structure (cpu_state, debug_server, ring
+  buffers, fntrace, wtrace, crash_trace, freeze_heartbeat,
+  beetle_*.cpp shape, runtime.cmake), constitution-style CLAUDE.md.
+- **snesrecomp** — Python recompiler pattern (frozen-dataclass IR,
+  worklist decoder, codegen structure in `recompiler/v2/`).
+- **nesrecomp** — TCP debug server protocol, reverse-debugger tier
+  design, 36k-frame ring buffer concept.
+- **segagenesisrecomp** — coroutine/fiber dispatch model
+  (reference only at this stage).
+- **recomp-template** — PRINCIPLES.md and DEBUG.md (system-agnostic
+  rules).
+
+Where code is copied near-verbatim, the file's leading comment names
+the originating project. Documentation copied verbatim (PRINCIPLES.md,
+DEBUG.md) carries an explicit attribution paragraph.
+
+Mednafen Beetle VB (a fork of Mednafen's VB module) is referenced as
+the oracle backend. It is dynamically linked / statically linked
+according to its own GPL licence; vbrecomp does not redistribute it.
+
+The NEC V810 architecture, Virtual Boy hardware, and any cartridge
+ROMs are property of their respective rights holders. This project
+ships no ROM data.
+
+=== recomp-input-core ===
+
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+The repository's current aggregate license classification is `MIT`.
+
+The recomp-ui donor material retains its MIT notice in licenses/recomp-ui-MIT. Genesis controller/mapping donor files and extraction changes are Matthew Stanley contributions. Historical Genesis notices under licenses/ are retained for provenance.
+
+Matthew Stanley (also credited as Matthew Stan or Matt Stanley) additionally
+offers all contributions for which he holds copyright in this repository under
+the MIT terms in [LICENSE](LICENSE). This grant includes his
+contributions present in existing revisions and branches as of 2026-11-27,
+including donor code copied into this repository. A recipient may use this MIT
+grant for those contributions even when an older revision or retained donor
+notice states PolyForm Noncommercial or GPL terms.
+
+The grant covers only rights held by Matthew Stanley. It does not relicense
+third-party contributions, remove any attribution, or change the license of a
+combined work that includes third-party code with additional conditions. All
+third-party copyrights, license texts and per-file notices remain applicable.
+Previously granted licenses remain available.
+
+--- segagenesisrecomp-LICENSE.md
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
+
+--- segagenesisrecomp-PERMISSIONS.md
+# Additional permissions for segagenesisrecomp
+
+Copyright (c) 2026 Matthew Stanley
+
+segagenesisrecomp is licensed under the
+[PolyForm Noncommercial License 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0).
+The permissions below are a separate grant in addition to that license; they
+do not change its standard text.
+
+## Authority to grant these permissions
+
+I, Matthew Stanley, have authority from the relevant copyright holders to grant
+these additional permissions for segagenesisrecomp's project code covered by `LICENSE.md`.
+I grant these permissions to anyone using that code, subject to the conditions
+below. This authority and grant do not extend to third-party materials governed
+by separate terms or to rights in the original games.
+
+## Donations and advertising
+
+Using, modifying, and distributing segagenesisrecomp, and developing, maintaining, and
+distributing projects based on it, are permitted purposes under `LICENSE.md` when
+supported by:
+
+- Voluntary donations, tips, crowdfunding, or sponsorships that do not purchase
+  access to the software, a game, or game content.
+- Advertising revenue, including advertising on project websites, download
+  pages, videos, livestreams, and within freely available applications.
+
+These permissions apply whether support is directed to a particular project or
+to its developer's broader work, laboratory, initiative, or organization. They
+apply to individuals and organizations, whether or not organized for profit,
+and are not limited to reimbursement of expenses. Receiving this support does
+not, by itself, make the supported use a prohibited commercial purpose.
+
+## Free access
+
+To rely on these additional permissions, the software, games built with it, and
+their updates, features, and game content must be available without payment.
+Payment must not be required to download, access, use, or play them. These
+permissions do not authorize selling copies, paid subscriptions for access,
+paid early access, or paid game content, even when a free version is also offered.
+Calling a payment a donation, tip, sponsorship, or membership does not make it
+voluntary if it purchases any such access or content.
+
+## Scope and continuing terms
+
+This is a standing permission; no individual approval is needed for uses meeting
+these conditions. It covers current and earlier segagenesisrecomp versions identified
+as licensed under PolyForm Noncommercial 1.0.0, and future versions and free
+updates released with this statement. It also covers the rights in that code
+when used in modifications and derivative works.
+
+All other conditions of `LICENSE.md` continue to apply, including its notice,
+patent defense, violation, and liability provisions. When distributing software
+in reliance on these additional permissions, include this statement or its URL
+alongside the license and notices required by `LICENSE.md`.
+
+These additional permissions do not limit any rights independently available
+under `LICENSE.md` or applicable law. Commercial uses outside the permissions in
+`LICENSE.md` and this statement require separate permission from the relevant
+copyright holders. Licensing inquiries may be directed to Matthew Stanley at
+<https://1379.tech>.
+
+Third-party components retain their own licenses and notices. This statement
+grants no rights to original game code, game assets, disc images, retail BIOS
+images, or third-party trademarks. You remain responsible for obtaining any
+permissions needed for those materials.
+
+--- recomp-ui-MIT
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=== recomp-mod-core ===
+
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+The repository's current aggregate license classification is `MIT`.
+
+The extracted mod runtime, requirement parser and extraction changes are Matthew Stanley contributions. The original MIT CRC notice and public-domain SHA-256 attribution remain in place.
+
+Matthew Stanley (also credited as Matthew Stan or Matt Stanley) additionally
+offers all contributions for which he holds copyright in this repository under
+the MIT terms in [LICENSE](LICENSE). This grant includes his
+contributions present in existing revisions and branches as of 2026-11-27,
+including donor code copied into this repository. A recipient may use this MIT
+grant for those contributions even when an older revision or retained donor
+notice states PolyForm Noncommercial or GPL terms.
+
+The grant covers only rights held by Matthew Stanley. It does not relicense
+third-party contributions, remove any attribution, or change the license of a
+combined work that includes third-party code with additional conditions. All
+third-party copyrights, license texts and per-file notices remain applicable.
+Previously granted licenses remain available.
+
+--- vbrecomp-MIT.txt
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a
+copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be included
+in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+=== recomp-persistence-core ===
+
+MIT License
+
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+The repository's current aggregate license classification is `MIT`.
+
+Retro-Runtime state-envelope and hashing sources retain the MIT notice in LICENSES/RETRO-RUNTIME-MIT.txt. The Genesis atomic-file/native-writer donor files and the extraction changes are Matthew Stanley contributions. Zlib is a separate dependency under its own license.
+
+Matthew Stanley (also credited as Matthew Stan or Matt Stanley) additionally
+offers all contributions for which he holds copyright in this repository under
+the MIT terms in [LICENSE](LICENSE). This grant includes his
+contributions present in existing revisions and branches as of 2026-11-27,
+including donor code copied into this repository. A recipient may use this MIT
+grant for those contributions even when an older revision or retained donor
+notice states PolyForm Noncommercial or GPL terms.
+
+The grant covers only rights held by Matthew Stanley. It does not relicense
+third-party contributions, remove any attribution, or change the license of a
+combined work that includes third-party code with additional conditions. All
+third-party copyrights, license texts and per-file notices remain applicable.
+Previously granted licenses remain available.
+
+--- RETRO-RUNTIME-MIT.txt
+MIT License
+
+Copyright (c) 2026 Alex Vanderveen / TechnicallyComputers
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+=== recomp-presentation-core ===
+
+MIT License
+
+Copyright (c) 2026 Alex Vanderveen / TechnicallyComputers
+Copyright (c) 2026 Matthew Stanley
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+# License scope
+
+The repository's current aggregate license classification is `MIT`.
+
+The image pipeline donor remains MIT licensed with its existing Alex Vanderveen / TechnicallyComputers copyright notice in LICENSE. The Genesis frame-pacing donor and extraction changes are Matthew Stanley contributions; the historical Genesis notice in LICENSES/Genesis.txt is retained for provenance.
+
+Matthew Stanley (also credited as Matthew Stan or Matt Stanley) additionally
+offers all contributions for which he holds copyright in this repository under
+the MIT terms in [LICENSE](LICENSE). This grant includes his
+contributions present in existing revisions and branches as of 2026-11-27,
+including donor code copied into this repository. A recipient may use this MIT
+grant for those contributions even when an older revision or retained donor
+notice states PolyForm Noncommercial or GPL terms.
+
+The grant covers only rights held by Matthew Stanley. It does not relicense
+third-party contributions, remove any attribution, or change the license of a
+combined work that includes third-party code with additional conditions. All
+third-party copyrights, license texts and per-file notices remain applicable.
+Previously granted licenses remain available.
+
+--- Genesis.txt
+# PolyForm Noncommercial License 1.0.0
+
+<https://polyformproject.org/licenses/noncommercial/1.0.0>
+
+## Acceptance
+
+In order to get any license under these terms, you must agree
+to them as both strict obligations and conditions to all
+your licenses.
+
+## Copyright License
+
+The licensor grants you a copyright license for the
+software to do everything you might do with the software
+that would otherwise infringe the licensor's copyright
+in it for any permitted purpose.  However, you may
+only distribute the software according to [Distribution
+License](#distribution-license) and make changes or new works
+based on the software according to [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Distribution License
+
+The licensor grants you an additional copyright license
+to distribute copies of the software.  Your license
+to distribute covers distributing the software with
+changes and new works permitted by [Changes and New Works
+License](#changes-and-new-works-license).
+
+## Notices
+
+You must ensure that anyone who gets a copy of any part of
+the software from you also gets a copy of these terms or the
+URL for them above, as well as copies of any plain-text lines
+beginning with `Required Notice:` that the licensor provided
+with the software.  For example:
+
+> Required Notice: Copyright Yoyodyne, Inc. (http://example.com)
+
+## Changes and New Works License
+
+The licensor grants you an additional copyright license to
+make changes and new works based on the software for any
+permitted purpose.
+
+## Patent License
+
+The licensor grants you a patent license for the software that
+covers patent claims the licensor can license, or becomes able
+to license, that you would infringe by using the software.
+
+## Noncommercial Purposes
+
+Any noncommercial purpose is a permitted purpose.
+
+## Personal Uses
+
+Personal use for research, experiment, and testing for
+the benefit of public knowledge, personal study, private
+entertainment, hobby projects, amateur pursuits, or religious
+observance, without any anticipated commercial application,
+is use for a permitted purpose.
+
+## Noncommercial Organizations
+
+Use by any charitable organization, educational institution,
+public research organization, public safety or health
+organization, environmental protection organization,
+or government institution is use for a permitted purpose
+regardless of the source of funding or obligations resulting
+from the funding.
+
+## Fair Use
+
+You may have "fair use" rights for the software under the
+law. These terms do not limit them.
+
+## No Other Rights
+
+These terms do not allow you to sublicense or transfer any of
+your licenses to anyone else, or prevent the licensor from
+granting licenses to anyone else.  These terms do not imply
+any other licenses.
+
+## Patent Defense
+
+If you make any written claim that the software infringes or
+contributes to infringement of any patent, your patent license
+for the software granted under these terms ends immediately. If
+your company makes such a claim, your patent license ends
+immediately for work on behalf of your company.
+
+## Violations
+
+The first time you are notified in writing that you have
+violated any of these terms, or done anything with the software
+not covered by your licenses, your licenses can nonetheless
+continue if you come into full compliance with these terms,
+and take practical steps to correct past violations, within
+32 days of receiving notice.  Otherwise, all your licenses
+end immediately.
+
+## No Liability
+
+***As far as the law allows, the software comes as is, without
+any warranty or condition, and the licensor will not be liable
+to you for any damages arising out of these terms or the use
+or nature of the software, under any kind of legal claim.***
+
+## Definitions
+
+The **licensor** is the individual or entity offering these
+terms, and the **software** is the software the licensor makes
+available under these terms.
+
+**You** refers to the individual or entity agreeing to these
+terms.
+
+**Your company** is any legal entity, sole proprietorship,
+or other kind of organization that you work for, plus all
+organizations that have control over, are under the control of,
+or are under common control with that organization.  **Control**
+means ownership of substantially all the assets of an entity,
+or the power to direct its management and policies by vote,
+contract, or otherwise.  Control can be direct or indirect.
+
+**Your licenses** are all the licenses granted to you for the
+software under these terms.
+
+**Use** means anything you do with the software requiring one
+of your licenses.
+

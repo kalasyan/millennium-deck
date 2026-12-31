@@ -1,0 +1,260 @@
+{
+  "$schema": "https://recompa.app/schema/recompa.json",
+  "format": 1,
+  "kind": "collection",
+  "name": "Millennium Deck",
+  "type": "recomp",
+  "upstream": "https://github.com/RetroPortingToolKit/gbarecomp",
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "description": "Eleven Yu-Gi-Oh! games for Game Boy Advance as native ports in one app, from The Sacred Cards to World Championship 2006. Unofficial and free; you need your own ROM of each game you want to play.",
+  "genres": [
+    "strategy",
+    "rpg"
+  ],
+  "dual_screen": false,
+  "asset_pattern": "(?i)\\.apk$",
+  "games": [
+    {
+      "id": "sacred-cards",
+      "name": "Yu-Gi-Oh! The Sacred Cards",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "The Sacred Cards ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "9a23ad34f67ac1f1343b7009f11ac95c77b782ef",
+              "label": "Europe (En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "wct2006",
+      "name": "Yu-Gi-Oh! Ultimate Masters: World Championship Tournament 2006",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "World Championship 2006 ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "0734be2fe17d9ef5ede88e0a14cd194656aa23d8",
+              "label": "Europe (En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "destiny-board-traveler",
+      "name": "Yu-Gi-Oh! Destiny Board Traveler",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "Destiny Board Traveler ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "96fd0e583ab49258b194f578e29e9a5d55122b50",
+              "label": "Europe (En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "reshef",
+      "name": "Yu-Gi-Oh! Reshef of Destruction",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "Reshef of Destruction ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "1d33877dcc5ec94cc0d68460163208c7ebfb6ad3",
+              "label": "Europe (En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "gx-duel-academy",
+      "name": "Yu-Gi-Oh! GX Duel Academy",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "GX Duel Academy ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "deb55081c6a567337943d1dddec29b1e6968bccc",
+              "label": "Europe (En)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "seven-trials",
+      "name": "Yu-Gi-Oh! 7 Trials to Glory: World Championship Tournament 2005",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "7 Trials to Glory ROM (GBA, USA)",
+          "accepted": [
+            {
+              "sha1": "e7a2fb1901a691b3fdd0a39fb574e6dd536b165e",
+              "label": "USA (En, Ja, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "wct2004",
+      "name": "Yu-Gi-Oh! World Championship Tournament 2004",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "World Championship 2004 ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "b791ee3241caef0566bca56bb70c6d37ad3b8621",
+              "label": "Europe (En, Ja, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "worldwide",
+      "name": "Yu-Gi-Oh! Worldwide Edition: Stairway to the Destined Duel",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "Worldwide Edition ROM (GBA, Japan)",
+          "accepted": [
+            {
+              "sha1": "a6eddd916eff82fa7841366bac1932b88201e548",
+              "label": "Japan (Ja, En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "eternal-duelist",
+      "name": "Yu-Gi-Oh! The Eternal Duelist Soul",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "The Eternal Duelist Soul ROM (GBA, USA)",
+          "accepted": [
+            {
+              "sha1": "510fbba212aca9bab95ea12f8fd933e62ee34dea",
+              "label": "USA (En)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "dungeon-dice",
+      "name": "Yu-Gi-Oh! Dungeon Dice Monsters",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "Dungeon Dice Monsters ROM (GBA, Europe)",
+          "accepted": [
+            {
+              "sha1": "3ded1227698fbdb2ba47f03025cd1934fc184b99",
+              "label": "Europe (En, Fr, De, Es, It)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    },
+    {
+      "id": "dm6",
+      "name": "Yu-Gi-Oh! Duel Monsters 6: Expert 2",
+      "original_platform": "gba",
+      "assets": [
+        {
+          "id": "rom",
+          "label": "Duel Monsters 6 Expert 2 ROM (GBA, Japan)",
+          "accepted": [
+            {
+              "sha1": "e5ee6fb7a6a4eb0e33197549fd30f8fe402b595f",
+              "label": "Japan (Ja)",
+              "format": "gba"
+            }
+          ],
+          "delivery": {
+            "mode": "in_app_picker"
+          },
+          "instructions_md": "Open the app, tap **Add ROM** and pick the file (`.gba` or `.zip`). The app finds out which game it is."
+        }
+      ]
+    }
+  ]
+}

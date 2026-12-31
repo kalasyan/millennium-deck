@@ -1,0 +1,168 @@
+[game]
+name = "Yu-Gi-Oh! The Sacred Cards"
+short_name = "sacred-cards"
+default_region = "eur"
+
+[program]
+name = "Yu-Gi-Oh! The Sacred Cards (Europe)"
+id = "AY7P"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+
+[identity]
+sha1 = "9a23ad34f67ac1f1343b7009f11ac95c77b782ef"
+md5 = "c43587fca1f7e02f611baab02d26716d"
+
+[rom]
+path = "../../roms/sacred-cards.gba"
+sha1 = "9a23ad34f67ac1f1343b7009f11ac95c77b782ef"
+
+[save]
+type = "sram"
+size = 32768
+path = "../../saves/sacred-cards.sav"
+
+[runtime]
+window_title = "Yu-Gi-Oh! The Sacred Cards"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false
+
+# Comandos del motor de sonido MP2K (gMPlayJumpTableTemplate, 0x089E7D84,
+# 36 entradas; ver tools/m4a_table.py). Se llaman desde una copia en IWRAM.
+
+[[extra_func]]
+addr = 0x08037B0C
+mode = "thumb"
+name = "mp2k_cmd_08037B0C"
+
+[[extra_func]]
+addr = 0x08037B24
+mode = "thumb"
+name = "mp2k_cmd_08037B24"
+
+[[extra_func]]
+addr = 0x08037B44
+mode = "thumb"
+name = "mp2k_cmd_08037B44"
+
+[[extra_func]]
+addr = 0x08037BB4
+mode = "thumb"
+name = "mp2k_cmd_08037BB4"
+
+[[extra_func]]
+addr = 0x08037BD4
+mode = "thumb"
+name = "mp2k_cmd_08037BD4"
+
+[[extra_func]]
+addr = 0x08037BF0
+mode = "thumb"
+name = "mp2k_cmd_08037BF0"
+
+[[extra_func]]
+addr = 0x08037C04
+mode = "thumb"
+name = "mp2k_cmd_08037C04"
+
+[[extra_func]]
+addr = 0x08037C34
+mode = "thumb"
+name = "mp2k_cmd_08037C34"
+
+[[extra_func]]
+addr = 0x08037C40
+mode = "thumb"
+name = "mp2k_cmd_08037C40"
+
+[[extra_func]]
+addr = 0x08037C54
+mode = "thumb"
+name = "mp2k_cmd_08037C54"
+
+[[extra_func]]
+addr = 0x08037C68
+mode = "thumb"
+name = "mp2k_cmd_08037C68"
+
+[[extra_func]]
+addr = 0x08037C98
+mode = "thumb"
+name = "mp2k_cmd_08037C98"
+
+[[extra_func]]
+addr = 0x08037CAC
+mode = "thumb"
+name = "mp2k_cmd_08037CAC"
+
+[[extra_func]]
+addr = 0x08037CC0
+mode = "thumb"
+name = "mp2k_cmd_08037CC0"
+
+[[extra_func]]
+addr = 0x08037CD4
+mode = "thumb"
+name = "mp2k_cmd_08037CD4"
+
+[[extra_func]]
+addr = 0x08037CE8
+mode = "thumb"
+name = "mp2k_cmd_08037CE8"
+
+[[extra_func]]
+addr = 0x08037CF4
+mode = "thumb"
+name = "mp2k_cmd_08037CF4"
+
+[[extra_func]]
+addr = 0x08037D0C
+mode = "thumb"
+name = "mp2k_cmd_08037D0C"
+
+[[extra_func]]
+addr = 0x08037D20
+mode = "thumb"
+name = "mp2k_cmd_08037D20"
+
+[[extra_func]]
+addr = 0x08037FEC
+mode = "thumb"
+name = "mp2k_cmd_08037FEC"
+
+[[extra_func]]
+addr = 0x08038260
+mode = "thumb"
+name = "mp2k_cmd_08038260"
+
+[[extra_func]]
+addr = 0x080382C8
+mode = "thumb"
+name = "mp2k_cmd_080382C8"
+
+[[extra_func]]
+addr = 0x080382DC
+mode = "thumb"
+name = "mp2k_cmd_080382DC"
+
+[[extra_func]]
+addr = 0x0803888C
+mode = "thumb"
+name = "mp2k_cmd_0803888C"
+
+[[extra_func]]
+addr = 0x08038C70
+mode = "thumb"
+name = "mp2k_cmd_08038C70"
+
+[[extra_func]]
+addr = 0x08038D38
+mode = "thumb"
+name = "mp2k_cmd_08038D38"

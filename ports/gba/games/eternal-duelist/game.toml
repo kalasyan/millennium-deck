@@ -1,0 +1,32 @@
+[game]
+name = "Yu-Gi-Oh! The Eternal Duelist Soul"
+short_name = "eternal-duelist"
+default_region = "usa"
+
+[program]
+name = "Yu-Gi-Oh! The Eternal Duelist Soul"
+id = "AY5E"
+load_address = 0x08000000
+size = 0x00800000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x08081000
+
+[identity]
+sha1 = "510fbba212aca9bab95ea12f8fd933e62ee34dea"
+md5 = "ec3f000ffde5754cb164a05d2d6f9053"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! The Eternal Duelist Soul"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

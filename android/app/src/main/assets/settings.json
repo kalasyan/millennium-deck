@@ -1,0 +1,17 @@
+[
+  {"key": "scale", "group": "image", "host": true, "title": {"en": "Size", "es": "Tamaño"}, "def": "0",
+   "values": [["0", {"en": "Fit the screen", "es": "Ajustar a la pantalla"}], ["1", {"en": "Exact pixels", "es": "Píxeles exactos"}], ["2", {"en": "Stretched", "es": "Estirado"}]]},
+  {"key": "filter", "group": "image", "host": true, "title": {"en": "Filter", "es": "Filtro"}, "def": "0",
+   "values": [["0", {"en": "Sharp", "es": "Nítido"}], ["1", {"en": "Smooth", "es": "Suave"}], ["4", {"en": "Rounded edges", "es": "Bordes redondeados"}], ["2", {"en": "LCD grid", "es": "Rejilla LCD"}], ["3", {"en": "Scanlines", "es": "Líneas CRT"}]]},
+  {"key": "volume", "group": "sound", "host": true, "title": {"en": "Volume", "es": "Volumen"}, "def": "100", "range": [0, 100, 10], "unit": "%"},
+  {"key": "touch", "group": "controls", "title": {"en": "Touch buttons", "es": "Botones táctiles"},
+   "note": {"en": "Automatic: they hide while you use a controller.", "es": "Automático: se esconden mientras uses un mando."}, "def": "auto",
+   "values": [["auto", {"en": "Automatic", "es": "Automático"}], ["off", {"en": "Never", "es": "Nunca"}]]},
+  {"key": "touch_size", "group": "controls", "title": {"en": "Button size", "es": "Tamaño de los botones"}, "def": "100", "range": [70, 140, 10], "unit": "%"},
+  {"key": "touch_alpha", "group": "controls", "title": {"en": "Button opacity", "es": "Opacidad de los botones"}, "def": "60", "range": [20, 100, 10], "unit": "%"},
+  {"key": "swap", "group": "controls", "title": {"en": "Swap A and B", "es": "Intercambiar A y B"}, "note": {"en": "On the controller.", "es": "En el mando."}, "type": "switch", "def": "0"},
+  {"key": "display", "group": "screen", "screens": 2, "title": {"en": "Play on", "es": "Jugar en"}, "note": {"en": "Also from the pause menu. The menu and the controller stay on the main one.", "es": "También desde el menú de pausa. El menú y el mando siguen en la principal."}, "def": "0",
+   "values": [["0", {"en": "Main screen", "es": "Pantalla principal"}], ["1", {"en": "Second screen", "es": "Segunda pantalla"}]]},
+  {"key": "other", "group": "screen", "screens": 2, "title": {"en": "Second screen, when unused", "es": "Segunda pantalla sin usar"}, "note": {"en": "Black, or as it is for other apps.", "es": "En negro, o como esté para otras apps."}, "def": "1",
+   "values": [["1", {"en": "Black", "es": "En negro"}], ["0", {"en": "Free", "es": "Libre"}]]}
+]

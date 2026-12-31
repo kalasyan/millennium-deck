@@ -1,0 +1,32 @@
+[game]
+name = "Yu-Gi-Oh! Worldwide Edition"
+short_name = "worldwide"
+default_region = "jpn"
+
+[program]
+name = "Yu-Gi-Oh! Worldwide Edition"
+id = "AYWJ"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x08097000
+
+[identity]
+sha1 = "a6eddd916eff82fa7841366bac1932b88201e548"
+md5 = "9a8abbb9e95ad1ead235e3ade9b7b429"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! Worldwide Edition"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

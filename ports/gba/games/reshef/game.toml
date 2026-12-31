@@ -1,0 +1,164 @@
+[game]
+name = "Yu-Gi-Oh! Reshef of Destruction"
+short_name = "reshef"
+default_region = "eur"
+
+[program]
+name = "Yu-Gi-Oh! Reshef of Destruction"
+id = "AY8P"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x0805E000
+
+[identity]
+sha1 = "1d33877dcc5ec94cc0d68460163208c7ebfb6ad3"
+md5 = "4f71a4e021f4b9319c9d4443dd710666"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! Reshef of Destruction"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false
+
+# gMPlayJumpTableTemplate 0x08AF5024
+
+[[extra_func]]
+addr = 0x0805992C
+mode = "thumb"
+name = "mp2k_cmd_0805992C"
+
+[[extra_func]]
+addr = 0x08059944
+mode = "thumb"
+name = "mp2k_cmd_08059944"
+
+[[extra_func]]
+addr = 0x08059964
+mode = "thumb"
+name = "mp2k_cmd_08059964"
+
+[[extra_func]]
+addr = 0x080599D4
+mode = "thumb"
+name = "mp2k_cmd_080599D4"
+
+[[extra_func]]
+addr = 0x080599F4
+mode = "thumb"
+name = "mp2k_cmd_080599F4"
+
+[[extra_func]]
+addr = 0x08059A10
+mode = "thumb"
+name = "mp2k_cmd_08059A10"
+
+[[extra_func]]
+addr = 0x08059A24
+mode = "thumb"
+name = "mp2k_cmd_08059A24"
+
+[[extra_func]]
+addr = 0x08059A54
+mode = "thumb"
+name = "mp2k_cmd_08059A54"
+
+[[extra_func]]
+addr = 0x08059A60
+mode = "thumb"
+name = "mp2k_cmd_08059A60"
+
+[[extra_func]]
+addr = 0x08059A74
+mode = "thumb"
+name = "mp2k_cmd_08059A74"
+
+[[extra_func]]
+addr = 0x08059A88
+mode = "thumb"
+name = "mp2k_cmd_08059A88"
+
+[[extra_func]]
+addr = 0x08059AB8
+mode = "thumb"
+name = "mp2k_cmd_08059AB8"
+
+[[extra_func]]
+addr = 0x08059ACC
+mode = "thumb"
+name = "mp2k_cmd_08059ACC"
+
+[[extra_func]]
+addr = 0x08059AE0
+mode = "thumb"
+name = "mp2k_cmd_08059AE0"
+
+[[extra_func]]
+addr = 0x08059AF4
+mode = "thumb"
+name = "mp2k_cmd_08059AF4"
+
+[[extra_func]]
+addr = 0x08059B08
+mode = "thumb"
+name = "mp2k_cmd_08059B08"
+
+[[extra_func]]
+addr = 0x08059B14
+mode = "thumb"
+name = "mp2k_cmd_08059B14"
+
+[[extra_func]]
+addr = 0x08059B2C
+mode = "thumb"
+name = "mp2k_cmd_08059B2C"
+
+[[extra_func]]
+addr = 0x08059B40
+mode = "thumb"
+name = "mp2k_cmd_08059B40"
+
+[[extra_func]]
+addr = 0x08059E0C
+mode = "thumb"
+name = "mp2k_cmd_08059E0C"
+
+[[extra_func]]
+addr = 0x0805A080
+mode = "thumb"
+name = "mp2k_cmd_0805A080"
+
+[[extra_func]]
+addr = 0x0805A0E8
+mode = "thumb"
+name = "mp2k_cmd_0805A0E8"
+
+[[extra_func]]
+addr = 0x0805A0FC
+mode = "thumb"
+name = "mp2k_cmd_0805A0FC"
+
+[[extra_func]]
+addr = 0x0805A6AC
+mode = "thumb"
+name = "mp2k_cmd_0805A6AC"
+
+[[extra_func]]
+addr = 0x0805AA90
+mode = "thumb"
+name = "mp2k_cmd_0805AA90"
+
+[[extra_func]]
+addr = 0x0805AB58
+mode = "thumb"
+name = "mp2k_cmd_0805AB58"

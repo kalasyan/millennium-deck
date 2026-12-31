@@ -1,0 +1,164 @@
+[game]
+name = "Yu-Gi-Oh! Destiny Board Traveler"
+short_name = "destiny-board-traveler"
+default_region = "eur"
+
+[program]
+name = "Yu-Gi-Oh! Destiny Board Traveler (Europe)"
+id = "BYDP"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x08041000
+
+[identity]
+sha1 = "96fd0e583ab49258b194f578e29e9a5d55122b50"
+md5 = "dfb46ddc7be8f75d7ad429b60b646aaa"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! Destiny Board Traveler"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false
+
+# gMPlayJumpTableTemplate 0x083825CC
+
+[[extra_func]]
+addr = 0x0803E038
+mode = "thumb"
+name = "mp2k_cmd_0803E038"
+
+[[extra_func]]
+addr = 0x0803E050
+mode = "thumb"
+name = "mp2k_cmd_0803E050"
+
+[[extra_func]]
+addr = 0x0803E070
+mode = "thumb"
+name = "mp2k_cmd_0803E070"
+
+[[extra_func]]
+addr = 0x0803E0E8
+mode = "thumb"
+name = "mp2k_cmd_0803E0E8"
+
+[[extra_func]]
+addr = 0x0803E108
+mode = "thumb"
+name = "mp2k_cmd_0803E108"
+
+[[extra_func]]
+addr = 0x0803E124
+mode = "thumb"
+name = "mp2k_cmd_0803E124"
+
+[[extra_func]]
+addr = 0x0803E138
+mode = "thumb"
+name = "mp2k_cmd_0803E138"
+
+[[extra_func]]
+addr = 0x0803E168
+mode = "thumb"
+name = "mp2k_cmd_0803E168"
+
+[[extra_func]]
+addr = 0x0803E174
+mode = "thumb"
+name = "mp2k_cmd_0803E174"
+
+[[extra_func]]
+addr = 0x0803E188
+mode = "thumb"
+name = "mp2k_cmd_0803E188"
+
+[[extra_func]]
+addr = 0x0803E19C
+mode = "thumb"
+name = "mp2k_cmd_0803E19C"
+
+[[extra_func]]
+addr = 0x0803E1CC
+mode = "thumb"
+name = "mp2k_cmd_0803E1CC"
+
+[[extra_func]]
+addr = 0x0803E1E0
+mode = "thumb"
+name = "mp2k_cmd_0803E1E0"
+
+[[extra_func]]
+addr = 0x0803E1F4
+mode = "thumb"
+name = "mp2k_cmd_0803E1F4"
+
+[[extra_func]]
+addr = 0x0803E208
+mode = "thumb"
+name = "mp2k_cmd_0803E208"
+
+[[extra_func]]
+addr = 0x0803E21C
+mode = "thumb"
+name = "mp2k_cmd_0803E21C"
+
+[[extra_func]]
+addr = 0x0803E228
+mode = "thumb"
+name = "mp2k_cmd_0803E228"
+
+[[extra_func]]
+addr = 0x0803E240
+mode = "thumb"
+name = "mp2k_cmd_0803E240"
+
+[[extra_func]]
+addr = 0x0803E254
+mode = "thumb"
+name = "mp2k_cmd_0803E254"
+
+[[extra_func]]
+addr = 0x0803E4E8
+mode = "thumb"
+name = "mp2k_cmd_0803E4E8"
+
+[[extra_func]]
+addr = 0x0803E764
+mode = "thumb"
+name = "mp2k_cmd_0803E764"
+
+[[extra_func]]
+addr = 0x0803E7D8
+mode = "thumb"
+name = "mp2k_cmd_0803E7D8"
+
+[[extra_func]]
+addr = 0x0803E7EC
+mode = "thumb"
+name = "mp2k_cmd_0803E7EC"
+
+[[extra_func]]
+addr = 0x0803EDCC
+mode = "thumb"
+name = "mp2k_cmd_0803EDCC"
+
+[[extra_func]]
+addr = 0x0803F234
+mode = "thumb"
+name = "mp2k_cmd_0803F234"
+
+[[extra_func]]
+addr = 0x0803F2FC
+mode = "thumb"
+name = "mp2k_cmd_0803F2FC"

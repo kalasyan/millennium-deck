@@ -1,0 +1,46 @@
+// The launcher is the same for every pack: -Ppack=<folder of pack/> picks its games, artwork, name and package id.
+plugins { id 'com.android.application' }
+
+def root = rootProject.projectDir.parentFile
+def packName = findProperty('pack') ?: 'yugioh'
+def packDir = new File(root, "pack/$packName")
+def props = new Properties()
+new File(packDir, 'pack.properties').withInputStream { props.load(it) }
+def keys = new Properties()
+def keyFile = new File(root, 'keystore.properties')
+if (keyFile.exists()) keyFile.withInputStream { keys.load(it) }
+
+android {
+    namespace 'com.kalasyan.portpack'
+    compileSdk 35
+    defaultConfig {
+        applicationId props.applicationId
+        minSdk 26
+        targetSdk 35
+        versionCode props.versionCode as int
+        versionName props.versionName
+    }
+    sourceSets.main {
+        res.srcDirs += new File(packDir, 'res')
+        assets.srcDirs += [new File(packDir, 'assets'), new File(root, "build/android/assets/$packName"), new File(root, 'build/android/licenses')]
+        jniLibs.srcDirs = [new File(root, 'build/android/jni')]
+    }
+    signingConfigs {
+        if (keys.storeFile) release {
+            storeFile new File(root, keys.storeFile)
+            storePassword keys.password
+            keyAlias keys.alias
+            keyPassword keys.password
+        }
+    }
+    buildTypes {
+        debug { applicationIdSuffix '.prueba' } // a second app for tests: its own saves, and run-as can put files in it
+        release { signingConfig keys.storeFile ? signingConfigs.release : signingConfigs.debug }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    packaging { jniLibs { useLegacyPackaging true } }
+    lint { checkReleaseBuilds false }
+}

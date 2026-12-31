@@ -1,0 +1,17 @@
+roms/
+covers/
+ext/
+out/
+build/
+gen/
+.gradle/
+*.gba
+*.sav
+*.bin
+*.apk
+local.properties
+__pycache__/
+*.keystore
+keystore.properties
+android/app/build/
+/recomp_*

@@ -1,0 +1,387 @@
+{
+ "name": {
+  "en": "Millennium Deck"
+ },
+ "tagline": {
+  "en": "Native ports",
+  "es": "Ports nativos"
+ },
+ "accent": "#F2C14E",
+ "games": [
+  {
+   "id": "sacred-cards",
+   "title": "The Sacred Cards",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2003",
+   "art": "sacred-cards.webp",
+   "covers": {
+    "Europe": "sacred-cards.webp"
+   },
+   "colors": [
+    "#4B2FA8",
+    "#0D0826",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Walk around the city, build your deck and duel your way through the tournament. It asks for its language when it starts.",
+    "es": "Recorre la ciudad, monta tu baraja y ábrete paso a duelos en el torneo. Pregunta el idioma al empezar."
+   },
+   "lib": "game_sacred-cards",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "The Sacred Cards",
+     "roms": {
+      "9a23ad34f67ac1f1343b7009f11ac95c77b782ef": "Europe (En, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wct2006",
+   "title": "World Championship 2006",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2006",
+   "art": "wct2006.webp",
+   "covers": {
+    "Europe": "wct2006.webp"
+   },
+   "colors": [
+    "#9A2433",
+    "#1B0409",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "The card game with its full rules: open packs, build decks and take on rivals of every level. It asks for its language when it starts.",
+    "es": "El juego de cartas con sus reglas completas: abre sobres, monta barajas y reta a rivales de todos los niveles. Pregunta el idioma al empezar."
+   },
+   "lib": "game_wct2006",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "World Championship 2006",
+     "roms": {
+      "0734be2fe17d9ef5ede88e0a14cd194656aa23d8": "Europe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "destiny-board-traveler",
+   "title": "Destiny Board Traveler",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2004",
+   "art": "destiny-board-traveler.webp",
+   "covers": {
+    "Europe": "destiny-board-traveler.webp"
+   },
+   "colors": [
+    "#1E8C93",
+    "#0A1C2E",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "A board game: roll the dice, move around the board and fight with your cards. It asks for its language when it starts.",
+    "es": "Juego de tablero: tira los dados, recorre las casillas y lucha con tus cartas. Pregunta el idioma al empezar."
+   },
+   "lib": "game_destiny-board-traveler",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "Destiny Board Traveler",
+     "roms": {
+      "96fd0e583ab49258b194f578e29e9a5d55122b50": "Europe"
+     }
+    }
+   ]
+  },
+  {
+   "id": "reshef",
+   "title": "Reshef of Destruction",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2004",
+   "art": "reshef.webp",
+   "covers": {
+    "Europe": "reshef.webp"
+   },
+   "colors": [
+    "#A3271B",
+    "#210606",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "The sequel to The Sacred Cards: travel the world and duel to recover the power of the Egyptian God Cards. It asks for its language when it starts.",
+    "es": "La continuación de The Sacred Cards: viaja por el mundo y gana duelos para recuperar el poder de las cartas de los dioses egipcios. Pregunta el idioma al empezar."
+   },
+   "lib": "game_reshef",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "Reshef of Destruction",
+     "roms": {
+      "1d33877dcc5ec94cc0d68460163208c7ebfb6ad3": "Europe (En, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "gx-duel-academy",
+   "title": "GX Duel Academy",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2006",
+   "art": "gx-duel-academy.webp",
+   "covers": {
+    "Europe": "gx-duel-academy.webp"
+   },
+   "colors": [
+    "#C2362B",
+    "#0C1B3A",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Life at Duel Academy: go to class, sit your exams and duel the other students. In English only.",
+    "es": "La vida en la Academia de Duelos: ve a clase, haz los exámenes y reta a los demás alumnos. Solo está en inglés."
+   },
+   "lib": "game_gx-duel-academy",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "GX Duel Academy",
+     "roms": {
+      "deb55081c6a567337943d1dddec29b1e6968bccc": "Europe (En)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "seven-trials",
+   "title": "7 Trials to Glory",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2005",
+   "art": "seven-trials.webp",
+   "covers": {
+    "USA": "seven-trials.webp"
+   },
+   "colors": [
+    "#5B3AA6",
+    "#120A2A",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "World Championship 2005: walk around the city, take on its duelists and pass the seven trials. It asks for its language when it starts.",
+    "es": "World Championship 2005: recorre la ciudad, reta a sus duelistas y supera las siete pruebas. Pregunta el idioma al empezar."
+   },
+   "lib": "game_seven-trials",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "usa",
+     "title": "7 Trials to Glory",
+     "roms": {
+      "e7a2fb1901a691b3fdd0a39fb574e6dd536b165e": "USA (En, Ja, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "wct2004",
+   "title": "World Championship 2004",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2004",
+   "art": "wct2004.webp",
+   "covers": {
+    "Europe": "wct2004.webp"
+   },
+   "colors": [
+    "#5A2FA0",
+    "#140A2C",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Straight to the duel: beat one rival after another, win packs and improve your deck. It asks for its language when it starts.",
+    "es": "Directo al duelo: vence a un rival tras otro, gana sobres y mejora tu baraja. Pregunta el idioma al empezar."
+   },
+   "lib": "game_wct2004",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "World Championship 2004",
+     "roms": {
+      "b791ee3241caef0566bca56bb70c6d37ad3b8621": "Europe (En, Ja, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "worldwide",
+   "title": "Worldwide Edition",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2003",
+   "art": "worldwide.webp",
+   "covers": {
+    "Japan": "worldwide.webp"
+   },
+   "colors": [
+    "#1F4FB0",
+    "#081432",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Duels all over Battle City, day by day. It starts in Japanese: on the city map press Start and choose the flag of your language.",
+    "es": "Duelos por toda Ciudad Batalla, día a día. Empieza en japonés: en el mapa de la ciudad pulsa Start y elige la bandera de España."
+   },
+   "lib": "game_worldwide",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "jpn",
+     "title": "Worldwide Edition",
+     "roms": {
+      "a6eddd916eff82fa7841366bac1932b88201e548": "Japan (Ja, En, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "eternal-duelist",
+   "title": "The Eternal Duelist Soul",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2002",
+   "art": "eternal-duelist.webp",
+   "covers": {
+    "USA": "eternal-duelist.webp"
+   },
+   "colors": [
+    "#B0641A",
+    "#241005",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "The first with the real rules of the card game: duel rivals of five levels. In English only.",
+    "es": "El primero con las reglas reales del juego de cartas: reta a rivales de cinco niveles. Solo está en inglés."
+   },
+   "lib": "game_eternal-duelist",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "usa",
+     "title": "The Eternal Duelist Soul",
+     "roms": {
+      "510fbba212aca9bab95ea12f8fd933e62ee34dea": "USA (En)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dungeon-dice",
+   "title": "Dungeon Dice Monsters",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2003",
+   "art": "dungeon-dice.webp",
+   "covers": {
+    "Europe": "dungeon-dice.webp"
+   },
+   "colors": [
+    "#8A4B1C",
+    "#1A0E06",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Dice instead of cards: roll them, unfold them into paths across the board and send your monsters to the rival. It asks for its language when it starts.",
+    "es": "Dados en vez de cartas: tíralos, despliégalos para abrir camino por el tablero y lanza tus monstruos contra el rival. Pregunta el idioma al empezar."
+   },
+   "lib": "game_dungeon-dice",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "eur",
+     "title": "Dungeon Dice Monsters",
+     "roms": {
+      "3ded1227698fbdb2ba47f03025cd1934fc184b99": "Europe (En, Fr, De, Es, It)"
+     }
+    }
+   ]
+  },
+  {
+   "id": "dm6",
+   "title": "Duel Monsters 6 Expert 2",
+   "subtitle": "",
+   "system": "Game Boy Advance · 2001",
+   "art": "dm6.webp",
+   "covers": {
+    "Japan": "dm6.webp"
+   },
+   "colors": [
+    "#A8321E",
+    "#1C0705",
+    "#F2C14E"
+   ],
+   "about": {
+    "en": "Duels across Battle City with the real rules of the card game. It never left Japan: in Japanese only.",
+    "es": "Duelos por Ciudad Batalla con las reglas reales del juego de cartas. No salió de Japón: solo está en japonés."
+   },
+   "lib": "game_dm6",
+   "module": "gba",
+   "languages": [],
+   "maxSpeed": 4,
+   "states": 4,
+   "versions": [
+    {
+     "id": "jpn",
+     "title": "Duel Monsters 6 Expert 2",
+     "roms": {
+      "e5ee6fb7a6a4eb0e33197549fd30f8fe402b595f": "Japan (Ja)"
+     }
+    }
+   ]
+  }
+ ],
+ "credits": [
+  [
+   "GBARecomp",
+   "Matthew Stanley · PolyForm Noncommercial 1.0.0",
+   "https://polyformproject.org/licenses/noncommercial/1.0.0"
+  ],
+  [
+   "Oxanium",
+   "The Oxanium Project Authors · SIL OFL 1.1",
+   "https://github.com/sevmeyer/oxanium"
+  ]
+ ]
+}

@@ -1,0 +1,32 @@
+[game]
+name = "Yu-Gi-Oh! 7 Trials to Glory"
+short_name = "seven-trials"
+default_region = "usa"
+
+[program]
+name = "Yu-Gi-Oh! 7 Trials to Glory"
+id = "BY7E"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+aot_scan_start = 0x08081000
+aot_scan_end = 0x08140000
+
+[identity]
+sha1 = "e7a2fb1901a691b3fdd0a39fb574e6dd536b165e"
+md5 = "27f9f0e73752cc2df3b73bc46048e8a2"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! 7 Trials to Glory"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

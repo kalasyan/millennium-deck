@@ -1,0 +1,32 @@
+[game]
+name = "Yu-Gi-Oh! GX Duel Academy"
+short_name = "gx-duel-academy"
+default_region = "eur"
+
+[program]
+name = "Yu-Gi-Oh! GX Duel Academy"
+id = "BYGP"
+load_address = 0x08000000
+size = 0x02000000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x080F2000
+
+[identity]
+sha1 = "deb55081c6a567337943d1dddec29b1e6968bccc"
+md5 = "e1cc21ebf4c3be179738ebbf44f25308"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! GX Duel Academy"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

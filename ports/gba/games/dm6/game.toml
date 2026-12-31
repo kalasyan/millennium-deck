@@ -1,0 +1,32 @@
+[game]
+name = "Yu-Gi-Oh! Duel Monsters 6 Expert 2"
+short_name = "dm6"
+default_region = "jpn"
+
+[program]
+name = "Yu-Gi-Oh! Duel Monsters 6 Expert 2"
+id = "AY6J"
+load_address = 0x08000000
+size = 0x01000000
+entry_pc = 0x08000000
+aot_scan_start = 0x080000C0
+aot_scan_end = 0x0808D000
+
+[identity]
+sha1 = "e5ee6fb7a6a4eb0e33197549fd30f8fe402b595f"
+md5 = "2820981c97087b1181fc44e722c64dc3"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! Duel Monsters 6 Expert 2"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false

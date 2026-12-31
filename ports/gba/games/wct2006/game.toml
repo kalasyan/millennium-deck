@@ -1,0 +1,33 @@
+[game]
+name = "Yu-Gi-Oh! World Championship Tournament 2006"
+short_name = "wct2006"
+default_region = "eur"
+
+[program]
+name = "Yu-Gi-Oh! World Championship Tournament 2006 (Europe)"
+id = "BY6P"
+load_address = 0x08000000
+size = 0x02000000
+entry_pc = 0x08000000
+aot_scan_start = 0x08013000
+aot_scan_end = 0x08115000
+
+[identity]
+sha1 = "0734be2fe17d9ef5ede88e0a14cd194656aa23d8"
+md5 = "020411d3b08f5639eb8cb878283f84bf"
+
+[save]
+type = "sram"
+size = 32768
+
+[runtime]
+window_title = "Yu-Gi-Oh! World Championship Tournament 2006"
+
+[video]
+screen = "raw"
+view_width = 240
+resize_view = false
+
+[audio]
+shadow = false
+

@@ -1,0 +1,68 @@
+diff --git a/src/runtime/bios_hle.cpp b/src/runtime/bios_hle.cpp
+index e31088f..d11cd59 100644
+--- a/src/runtime/bios_hle.cpp
++++ b/src/runtime/bios_hle.cpp
+@@ -223,8 +223,10 @@ void do_cpu_set() {
+     bool fixed = (ctrl >> 24) & 1u;
+     bool w32   = (ctrl >> 26) & 1u;
+     if (w32) {
++        // As in CpuFastSet: block transfers ignore the low address bits, and
++        // games pass Thumb function pointers when relocating code into IWRAM.
+         for (uint32_t i = 0; i < count; ++i) {
+-            wr32(dst, rd32(src));
++            wr32(dst & ~3u, rd32(src & ~3u));
+             dst += 4; if (!fixed) src += 4;
+         }
+     } else {
+@@ -532,6 +534,13 @@ int dispatch_math(uint32_t swi) {
+ }
+ 
+ int dispatch_services(uint32_t swi) {
++    // The BIOS copies and decompresses nothing from its own area: it returns at
++    // once. Games do ask for it, with a null pointer (GBATEK, mGBA GBASwi16).
++    if (((swi >= SWI_CPU_SET && swi <= SWI_CPU_FAST_SET) || (swi >= SWI_BIT_UNPACK && swi <= SWI_DIFF_16BIT_UNFILTER)) &&
++        !(R(0) & 0x0E000000u)) {
++        runtime_tick(10);
++        return 1;
++    }
+     if (dispatch_math(swi)) return 1;
+     uint32_t cost = 45;  // nominal SWI overhead for the non-stall cases
+     switch (swi) {
+diff --git a/src/runtime/runtime.cpp b/src/runtime/runtime.cpp
+index 4739a12..89433d5 100644
+--- a/src/runtime/runtime.cpp
++++ b/src/runtime/runtime.cpp
+@@ -1,3 +1,17 @@
++#include <algorithm>
++#include <cstddef>
++#include <cstdint>
++static void repair_shifted_isr(std::uint8_t *iwram, const std::uint8_t *rom, std::size_t rom_size) {
++    static const std::uint8_t head[] = {0xb5, 0x82, 0xb0, 0x36, 0x48, 0x41, 0x68, 0x00, 0x68, 0x00, 0x90, 0x01, 0x91, 0x35, 0x4a, 0x35};
++    constexpr std::size_t size = 72 * 4;
++    for (std::size_t at = 0; at + size <= 0x8000; at += 4) {
++        if (!std::equal(head, head + sizeof head, iwram + at))
++            continue;
++        const std::uint8_t *from = std::search(rom, rom + rom_size, iwram + at, iwram + at + size);
++        if (from != rom + rom_size && (from - rom) % 4 == 1)
++            std::copy_n(from - 1, size, iwram + at);
++    }
++}
+ #include <recomp_diagnostics/owner_mailbox.hpp>
+ #include <recomp_persistence/atomic_file.h>
+ // runtime.cpp - shared BIOS+ROM runner for generated game binaries.
+@@ -2664,6 +2678,7 @@ int run_game(int argc, char** argv, const RunOptions& opts) {
+         if (!debug::load_state(path.c_str(), make_snapshot_ctx(), &e)) {
+             return false;
+         }
++        repair_shifted_isr(bus.iwram_ptr(), rom.data(), rom.size());
+         // Overlay cursors and active delivery are host state, not emulated
+         // state. Discard them so a pre-load cue cannot continue over the
+         // restored world, but retain the stream capability: loading does not
+@@ -2695,6 +2710,7 @@ int run_game(int argc, char** argv, const RunOptions& opts) {
+                                      make_snapshot_ctx(), &e)) {
+             return false;
+         }
++        repair_shifted_isr(bus.iwram_ptr(), rom.data(), rom.size());
+         bus.io().set_keyinput(bus.io().host_keyinput());  // see do_savestate_load
+         sync_frame_counter();
+         g_runtime_cycles = 0;
