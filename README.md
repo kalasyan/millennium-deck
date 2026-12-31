@@ -78,16 +78,15 @@ The folder appears after opening the app once. Recent Android versions hide `And
 
 ## Tested on
 
-AYN Thor and AYANEO Pocket FIT (KONKR), both with a 64-bit ARM processor. The eleven games start and run at about 60 fps on the Thor.
+AYN Thor and AYANEO Pocket FIT (KONKR), both with a 64-bit ARM processor. The eleven games start and run at about 60 fps.
 
 | Tested on a console | Games |
 |---|---|
-| A whole duel | The Sacred Cards, World Championship 2006, Reshef of Destruction, World Championship 2004, Worldwide Edition, The Eternal Duelist Soul |
+| A whole duel | The Sacred Cards, World Championship 2006, Reshef of Destruction, GX Duel Academy, 7 Trials to Glory, World Championship 2004, Worldwide Edition, The Eternal Duelist Soul |
 | Only some turns or rounds | Destiny Board Traveler, Dungeon Dice Monsters, Duel Monsters 6 Expert 2 |
-| Menus and city only, no duel yet | GX Duel Academy, 7 Trials to Glory |
 
 Saving in the game, closing the app and continuing works in all of them except Dungeon Dice Monsters, where its saved game loads but a change made on the console
-Destiny Board Traveler does not save a match in progress. has not been checked. No game has been played to the end, and the link cable has not been tested.
+has not been checked. Destiny Board Traveler does not save a match in progress. No game has been played to the end, and the link cable has not been tested.
 
 ## Build it
 

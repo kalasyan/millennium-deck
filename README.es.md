@@ -78,16 +78,15 @@ ordenador, usa la transferencia de archivos por USB o `adb push`.
 
 ## Probado en
 
-AYN Thor y AYANEO Pocket FIT (KONKR), las dos con procesador ARM de 64 bits. Los once juegos arrancan y van a unos 60 fps en la Thor.
+AYN Thor y AYANEO Pocket FIT (KONKR), las dos con procesador ARM de 64 bits. Los once juegos arrancan y van a unos 60 fps.
 
 | Probado en consola | Juegos |
 |---|---|
-| Un duelo entero | The Sacred Cards, World Championship 2006, Reshef of Destruction, World Championship 2004, Worldwide Edition, The Eternal Duelist Soul |
+| Un duelo entero | The Sacred Cards, World Championship 2006, Reshef of Destruction, GX Duel Academy, 7 Trials to Glory, World Championship 2004, Worldwide Edition, The Eternal Duelist Soul |
 | Solo algunos turnos o rondas | Destiny Board Traveler, Dungeon Dice Monsters, Duel Monsters 6 Expert 2 |
-| Solo menús y ciudad, sin duelo todavía | GX Duel Academy, 7 Trials to Glory |
 
 Guardar en el juego, cerrar la app y continuar funciona en todos menos en Dungeon Dice Monsters, donde la partida guardada carga pero no se ha comprobado un
-Destiny Board Traveler no guarda una partida a medias. cambio hecho en la consola. No se ha jugado ninguno hasta el final ni se ha probado el cable link.
+cambio hecho en la consola. Destiny Board Traveler no guarda una partida a medias. No se ha jugado ninguno hasta el final ni se ha probado el cable link.
 
 ## Compilar
 
